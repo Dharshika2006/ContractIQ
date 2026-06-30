@@ -4,6 +4,14 @@ AI-powered contract intelligence platform — upload a contract and get structur
 
 The platform ships as a **FastAPI backend** (`main.py`) with a **Next.js frontend** (`frontend/`). A legacy single-file **Streamlit prototype** (`app.py`) is also included in the repo for reference but is not the actively developed interface — use the FastAPI + Next.js stack described below.
 
+Team Project
+This project was developed collaboratively as part of a team.
+
+My Contributions
+- Frontend development using Next.js and React
+- UI implementation and integration
+- Collaboration on the full-stack application
+
 ---
 
 ## Features
